@@ -42,7 +42,7 @@
 - 阅读排行榜的阅读量改到靠右
 - 文章末尾加入合集的上一篇和下一篇功能
 - 修复公式溢出 `1px` （可能只有我有这个问题）
-- 特殊注释块
+- 特殊引用块
   - 简写的 `<details>` 标签
   - 左右分栏，任意数量，[见示例](https://www.cnblogs.com/QiFande/p/23954568)
   - 联动多语言卡片，[见示例](https://www.cnblogs.com/QiFande/p/19715362)
@@ -57,7 +57,7 @@
 - `base.ts` 脚本的基本工具函数
 - `cnb-types.ts` 方便用来注入的对博客园自带脚本的类型补充
 - `lang-card.ts` 联动多语言卡片相关
-- `magic-quote.peggy` 特殊注释块的标志语法
-- `magic-quote.ts` 特殊注释块相关
+- `magic-quote.peggy` 特殊引用块的标志语法
+- `magic-quote.ts` 特殊引用块相关
 - `main.ts` 主脚本
 - `styles.css` 我目前博客的所有自定义 CSS
