@@ -1,0 +1,12 @@
+{
+	"scripts": {
+		"build:mquo": "peggy --format es --dts --return-types {\\\"MagicQuoteExpr\\\":\\\"import('../magic-quote.ts').MagicQuoteExpr\\\"} -o dist/magic-quote-parser.js magic-quote.peggy",
+		"copy": "esbuild --minify --bundle main.ts | clip"
+	},
+	"type": "module",
+	"devDependencies": {
+		"@types/jquery": "3.3.1",
+		"esbuild": "latest",
+		"peggy": "^5.1.1"
+	}
+}
